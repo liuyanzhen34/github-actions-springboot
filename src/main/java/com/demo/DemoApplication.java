@@ -12,7 +12,7 @@ public class DemoApplication {
         SpringApplication.run(DemoApplication.class, args);
     }
 
-    @GetMapping("/love")
+    @GetMapping("/")
     public String love() {
         return "I love you ,wengjuanjuan";
     }
